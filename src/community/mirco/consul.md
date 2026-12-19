@@ -114,7 +114,7 @@ $ consul agent -dev -bind=192.168.48.141 -data-dir=/tmp/consul -ui -node=dev01
 
 当成功运行后，访问`127.0.0.1:8500`，就可以浏览 Web 界面。
 
-<img src="https://public-1308755698.cos.ap-chongqing.myqcloud.com//img/202308251740238.png"  />
+<img src="/images/202308251740238.png"  />
 
 dev01 的图标是一个星星，就说明它是 leader 节点。
 
@@ -229,7 +229,7 @@ client01  192.168.48.141:8301  alive   client  1.16.1  2         dc1  default   
 - Partition，节点隶属的分区，属于企业版功能，每个节点只能与同一分区的节点进行通信
 - Segment，节点隶属的网段，属于企业版功能
 
-<img src="https://public-1308755698.cos.ap-chongqing.myqcloud.com//img/202308251814336.png"  />
+<img src="/images/202308251814336.png"  />
 
 同样的，如果想要一个节点退出，应该使用`consul leave`让节点优雅退出，并通知其他节点自己将要退出，对于多节点的情况下，节点的优雅退出尤为重要，因为这关系到数据的一致性。
 
